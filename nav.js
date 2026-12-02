@@ -11,6 +11,8 @@ var items=[
 ['learn.html','آموزش','<path d="M12 4L2 9l10 5 10-5-10-5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/>'],
 ['quiz.html','آزمون','<rect x="5" y="5" width="14" height="16" rx="2"/><path d="M9 5V3h6v2"/><path d="M9 13l2 2 4-5"/>'],
 ['maghale.html','مقاله','<rect x="3.5" y="4.5" width="17" height="16" rx="2"/><path d="M7.5 9h9M7.5 12.5h9M7.5 16h5.5"/>'],
+['podcasts.html','پادکست','<path d="M4 13a8 8 0 0 1 16 0"/><path d="M4 13v4a2 2 0 0 0 2 2h1v-7H6a2 2 0 0 0-2 2zM20 13v4a2 2 0 0 1-2 2h-1v-7h1a2 2 0 0 1 2 2z"/>'],
+['assistant.html','دستیار','<circle cx="12" cy="12" r="8"/><path d="M8 12h.01M12 12h.01M16 12h.01M9 20l3-2 3 2"/>'],
 ['results.html','نتایج','<path d="M7 4h10v4a5 5 0 0 1-10 0V4z"/><path d="M7 5H4v2a4 4 0 0 0 4 4"/><path d="M17 5h3v2a4 4 0 0 1-4 4"/><path d="M12 13v4"/><path d="M8 21h8"/><path d="M10 21c0-2.2.9-4 2-4s2 1.8 2 4"/>'],
 ['plans.html','پلن‌ها','<path d="M7 3.5h10l4 5.5-9 11.5L3 9l4-5.5z"/><path d="M3 9h18"/><path d="M12 20.5L8.5 9 12 3.5 15.5 9 12 20.5"/>'],
 ['platforms.html','پلتفرم‌ها','<rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M12 16.5v4M8 20.5h8"/>'],
